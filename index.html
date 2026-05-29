@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CARSY</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header id="head">
+    <div class="head-box">
+      <img src="Image/logo.png" alt="LOGO" class="logo" />
+      <h1 class="showroom-name">CARSY</h1>
+      <nav class="menu">
+        <ul class="nav-menu">
+          <li class="list-item"><a href="#" class="list-link">DEMOS</a></li>
+          <li class="list-item">
+            <a href="#about" class="list-link">ABOUT US</a>
+          </li>
+          <li class="list-item"><a href="#service" class="list-link">SERVICE</a></li>
+          <li class="list-item"><a href="#explore" class="list-link">EXPLORE</a></li>
+          <li class="list-item">
+            <a href="#contact" class="list-link">CONTACT </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- HAMBURGER -->
+      <div class="menu-btn" onclick="openMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <aside id="sideMenu" class="side-menu">
+    <span class="close-btn" onclick="closeMenu()">×</span>
+
+    <div class="menu-profile">
+      <img src="Image/logo.png" />
+      <h3>CARSY</h3>
+      <p>Welcome</p>
+    </div>
+
+    <div class="divider"></div>
+    <a href="#" onclick="closeMenu()">DEMOS</a>
+    <a href="#about" onclick="closeMenu()">ABOUT US</a>
+    <a href="#service" onclick="closeMenu()">SERVICE</a>
+    <a href="#explore" onclick="closeMenu()">EXPLORE</a>
+    <a href="#contact" onclick="closeMenu()">CONTACT</a>
+
+    <div class="divider"></div>
+
+    <!-- FOOTER -->
+    <div class="menu-footer">© 2026 CARSY</div>
+  </aside>
+  <section id="hero">
+    <div class="hero-box">
+      <!-- HERO TEXT -->
+      <div class="hero-content">
+        <h6>DISCOVER THE PASSION AND EXPERTISE BEHIND CARSY</h6>
+
+        <h1>
+          TOP-QUALITY SERVICES <br />
+          FOR YOUR VEHICLES
+        </h1>
+      </div>
+
+      <!-- HERO CARDS -->
+      <div class="hero-cards">
+        <!-- CARD 1 -->
+        <div class="card">
+          <h4>CYLINDER CONFIGURATION</h4>
+          <p class="info">Cylinder Configuration: V8</p>
+          <p>
+            Welcome to Carsy. Your trusted partner in car care and automotive
+            services.
+          </p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+          <h4>FUEL EFFICIENCY</h4>
+          <p class="info">Fuel Efficiency: 30 MPG</p>
+          <p>
+            Welcome to Carsy. Your trusted partner in car care and automotive
+            services.
+          </p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+          <h4>MAX REVOLUTIONS</h4>
+          <p class="info">Max RPM: 7,000</p>
+          <p>
+            Welcome to Carsy. Your trusted partner in car care and automotive
+            services.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <div class="about-box">
+      <h6>DISCOVER THE PASSION AND EXPERTISE BEHIND CARSY</h6>
+
+      <h1>
+        FROM OUR GARAGE TO YOUR DRIVEWAY:
+        <br />
+        THE STORY OF CARSY'S COMMITMENT TO
+        <br />
+        SUPERIOR CAR CARE AND CUSTOMER
+        <br />
+        SATISFACTION
+      </h1>
+
+      <!-- LEFT SIDE -->
+      <div class="value-box">
+        <h5>CORE VALUES</h5>
+
+        <p>
+          At Carsy, our values are the bedrock of our company. We uphold
+          integrity in all our actions, believing that honesty and
+          transparency build the foundation of trust with our customers and
+          partners. We strive for excellence, constantly seeking improvement.
+        </p>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="know-box">
+        <h5>GET TO KNOW</h5>
+
+        <p>
+          Our goals at Carsy are designed to drive our continuous improvement
+          and success. We aim to provide exceptional service that exceeds
+          customer expectations, ensuring every interaction leaves a positive
+          impression.
+        </p>
+      </div>
+
+      <!-- CARD 1 -->
+      <div class="diagnostic-box">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+
+        <h6>DIAGNOSTICS</h6>
+
+        <img src="Image/break-repair.jpg" alt="Brake Repair" class="diag-pic" />
+
+        <h3>BRAKE REPAIR</h3>
+
+        <p class="diag-text">
+          At Carsy, we offer a comprehensive range of automotive services to
+          keep your vehicles running smoothly. Trust Carsy for all your car
+          care needs.
+        </p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="maintenance-box">
+        <i class="fa-solid fa-gear"></i>
+
+        <h6>MAINTENANCE</h6>
+
+        <img src="Image/engine-repair.jpg" alt="Engine Repair" class="mainten-pic" />
+
+        <h3>ENGINE REPAIR</h3>
+
+        <p class="mainten-text">
+          At Carsy, we offer a comprehensive range of automotive services to
+          keep your vehicles running smoothly. Trust Carsy for all your car
+          care needs.
+        </p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="repair-box">
+        <i class="fa-solid fa-car"></i>
+
+        <h6>TIRE REPAIR</h6>
+
+        <img src="Image/tire-repair.jpg" alt="Tire Repair" class="rep-pic" />
+
+        <h3>TIRE REPAIR</h3>
+
+        <p class="rep-text">
+          At Carsy, we offer a comprehensive range of automotive services to
+          keep your vehicles running smoothly. Trust Carsy for all your car
+          care needs.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section id="why-choose">
+    <div class="why-choose-box">
+      <!-- LEFT SIDE -->
+      <div class="why-text-info">
+        <h6>DISCOVER THE CARSY ADVANTAGE</h6>
+        <h1>WHY CHOOSE CARSY?</h1>
+
+        <p>
+          At Carsy, we prioritize your vehicle's performance and your
+          satisfaction. Our expert team delivers top-quality service using the
+          latest technology and industry best practices. We offer
+          comprehensive automotive care, from routine maintenance to complex
+          repairs, ensuring your car runs smoothly and efficiently.
+        </p>
+
+        <!-- PROGRESS 1 -->
+        <h5>EXPERT TECHNICIANS</h5>
+        <h4>90%</h4>
+        <div class="line">
+          <div class="exp-red-line"></div>
+        </div>
+
+        <!-- PROGRESS 2 -->
+        <h5>QUICK TURNAROUND</h5>
+        <h4>85%</h4>
+        <div class="line">
+          <div class="qui-red-line"></div>
+        </div>
+
+        <!-- PROGRESS 3 -->
+        <h5>QUALITY ASSURANCE</h5>
+        <h4>95%</h4>
+        <div class="line">
+          <div class="qua-red-line"></div>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE IMAGE -->
+      <div class="why-choose-pic">
+        <img src="Image/why.jpg" alt="Why Choose Carsy" />
+      </div>
+    </div>
+
+    <!-- ================= FAQ SECTION ================= -->
+
+    <div class="faq-container">
+      <!-- LEFT IMAGE -->
+      <div class="faq-image">
+        <img src="Image/why-2.jpg" alt="FAQ Carsy" />
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="faq-content">
+        <h6>QUICK FAQS EASY ANSWERS</h6>
+        <h1>ALL YOU NEED TO KNOW</h1>
+
+        <p>
+          At Carsy, we prioritize your vehicle's performance and your
+          satisfaction. Our expert team delivers top-quality service using the
+          latest technology and industry best practices.
+        </p>
+
+        <div class="faq-item">
+          <h3>WHAT SERVICES DO YOU OFFER?</h3>
+          <div class="plus">+</div>
+        </div>
+
+        <div class="faq-item">
+          <h3>HOW DO I SCHEDULE AN APPOINTMENT?</h3>
+          <div class="plus">+</div>
+        </div>
+
+        <div class="faq-item">
+          <h3>HOW DO I MAINTAIN MY CAR'S BATTERY?</h3>
+          <div class="plus">+</div>
+        </div>
+
+        <div class="faq-item">
+          <h3>WHAT DOES THE CHECK ENGINE LIGHT MEAN?</h3>
+          <div class="plus">+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="service">
+    <div class="service-box">
+
+      <h6>YOUR VEHICLE SERVICE ADVENTURE</h6>
+      <h1>DRIVE THROUGH OUR <br> SERVICE PROCESS</h1>
+
+      <button class="ser-btn">BEST SERVICES</button>
+      <button class="cust-btn">OUR CUSTOMERS</button>
+
+      <div class="ser-info">
+
+        <div class="ser-text-1">
+          <p>01</p>
+          <h3>BOOK AN APPOINTMENT</h3>
+          <p>
+            At Carsy, we streamline the car service process to ensure a
+            hassle-free experience. The journey begins with booking an
+            appointment where you select a convenient time and date.
+          </p>
+        </div>
+
+        <div class="ser-text-2">
+          <p>02</p>
+          <h3>CHOOSE YOUR SERVICE</h3>
+          <p>
+            Select the service your vehicle needs, from maintenance
+            and diagnostics to complete repair solutions.
+          </p>
+        </div>
+
+        <div class="ser-text-3">
+          <p>03</p>
+          <h3>CONFIRM YOUR REQUEST</h3>
+          <p>
+            Review your booking details and confirm your request
+            for a smooth and efficient service experience.
+          </p>
+        </div>
+
+        <div class="ser-text-4">
+          <p>04</p>
+          <h3>DROP OFF YOUR VEHICLE</h3>
+          <p>
+            Bring your vehicle to our workshop where our experts
+            will inspect and prepare it for servicing.
+          </p>
+        </div>
+
+        <div class="ser-text-5">
+          <p>05</p>
+          <h3>SERVICE AND REPAIR</h3>
+          <p>
+            Our professional technicians perform high-quality
+            maintenance and repair using advanced tools and equipment.
+          </p>
+        </div>
+
+        <div class="ser-text-6">
+          <p>06</p>
+          <h3>REVIEW AND PICK UP</h3>
+          <p>
+            Review the completed work, get service updates,
+            and drive away with confidence.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="other-info">
+
+        <div class="spe-sty">
+          <h2>SPEED STORIES</h2>
+          <p>
+            We offer competitive pricing, transparent quotes, and a seamless
+            service process, making your experience stress-free and satisfying.
+          </p>
+          <button class="spe-sry-btn">ABOUT US</button>
+        </div>
+
+        <div class="img-box">
+          <img src="Image/spe-sty.jpg" alt="Car Image">
+        </div>
+
+        <div class="car-show">
+          <h2>CAR SHOWCASE</h2>
+          <p>
+            Explore our premium car collection and discover stylish,
+            modern, and high-performance vehicles.
+          </p>
+          <button class="car-show-btn">OUR GALLERY</button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section id="package">
+    <div class="package-box">
+
+      <div class="pack-about">
+        <h6>DISCOVER OUR COMPLETE CAR CARE</h6>
+        <h1>ESSENTIAL SERVICE PACKAGE</h1>
+      </div>
+
+      <!-- BASIC PACKAGE -->
+      <div class="pack-text-1">
+
+        <div class="basic">
+          <h6>BASIC – CARE PACKAGE</h6>
+        </div>
+
+        <div class="price">
+          <h5>PRICE</h5>
+          <h1>$99</h1>
+        </div>
+
+        <div class="service-item">
+          <h3>Oil Change</h3>
+          <p>Replace old with high-quality synthetic to ensure your engine runs smoothly.</p>
+        </div>
+
+        <div class="service-item">
+          <h3>Tire Rotation</h3>
+          <p>Rotate tires to promote even wear and extend tire life.</p>
+        </div>
+
+        <div class="service-item">
+          <h3>Brake Inspection</h3>
+          <p>Comprehensive check of brake pads, rotors, and fluid to ensure safety.</p>
+        </div>
+
+        <div class="service-item">
+          <h3>Fluid Top-Off</h3>
+          <p>Refill essential fluids including windshield washer, brake, and coolant.</p>
+        </div>
+
+        <button class="bas-pur-btn">
+          PURCHASE A PACKAGE NOW
+        </button>
+
+      </div>
+
+      <!-- PREMIUM PACKAGE -->
+      <div class="pack-text-2">
+
+        <div class="prem">
+          <h6>PREMIUM – CARE PACKAGE</h6>
+        </div>
+
+        <div class="price">
+          <h5>PRICE</h5>
+          <h1>$199</h1>
+        </div>
+
+        <div class="service-item">
+          <h3>Engine Diagnostic</h3>
+          <p>Advanced diagnostics to identify and address potential issues.</p>
+        </div>
+
+        <div class="service-item">
+          <h3>Alignment Check</h3>
+          <p>Ensure wheels are properly aligned for optimal handling.</p>
+        </div>
+
+        <div class="service-item">
+          <h3>Air System Check</h3>
+          <p>Replace engine air filter for improved performance.</p>
+        </div>
+
+        <div class="service-item">
+          <h3>AC System Check</h3>
+          <p>Inspect and test air conditioning system for cooling.</p>
+        </div>
+
+        <div class="service-item">
+          <h3>Interior Vacuum</h3>
+          <p>Thorough vacuuming to keep your car clean and fresh.</p>
+        </div>
+
+        <button class="prem-pur-btn">
+          PURCHASE A PACKAGE NOW
+        </button>
+
+      </div>
+
+
+    </div>
+  </section>
+
+  <section id="gallery">
+
+    <div class="gallery-box">
+      <!-- first row -->
+      <div class="car-img">
+        <img src="Image/gal-1.jpg" alt="">
+      </div>
+      <div class="gal-about">
+        <p>July 15, 2025 – By Drew Asams</p>
+        <h3>BENIFITS OF REGULAR OIL CHANGES: WHY IT'S ESSENTIAL</h3>
+        <P>Stey informed about new car related Trust Carsy for all your automative needs.</P>
+      </div>
+
+      <div class="car-img">
+        <img src="Image/gal-4.jpg" alt="">
+      </div>
+
+      <div class="gal-about">
+        <p>August 5, 2025 – By Quinn Baley</p>
+        <h3>DIY CAR CARE:SIMPLE FIXES YOU CAN DO AT HOME</h3>
+        <P>Stey informed about new car related Trust Carsy for all your automative needs.</P>
+      </div>
+      <!-- second row -->
+      <div class="gal-about">
+        <p>Jan 7, 2026 – By Taylor Margon</p>
+        <h3>DIY CAR CARE:SIMPLE FIXES YOU CAN DO AT HOME</h3>
+        <P>Stey informed about new car related Trust Carsy for all your automative needs.</P>
+      </div>
+
+      <div class="car-img">
+        <img src="Image/gal-2.jpg" alt="">
+      </div>
+
+      <div class="gal-about">
+        <p>Apr24, 2026 – By Biley Carter</p>
+        <h3>DIY CAR CARE:SIMPLE FIXES YOU CAN DO AT HOME</h3>
+        <P>Stey informed about new car related Trust Carsy for all your automative needs.</P>
+      </div>
+
+      <div class="car-img">
+        <img src="Image/gal-3.jpg" alt="">
+      </div>
+  </section>
+
+  <section id="upgrade">
+    <div class="upgrade-box">
+      <div class="upg-text">
+        <h6>BOOK YOUR APPOINTMENT TODAY</h6>
+        <h1>UPGRAGE YOUR RIDE!</h1>
+        <P>Schedule your service appointment today to ensure your vehicle receives top-notch care form our expert
+          technicians. Don't wait keep car running smoothly with a quick and easy booking.</P>
+      </div>
+    </div>
+  </section><section id="explore">
+  <div class="explore-box">
+
+    <h1>EXPLORE OUR FULL RANGE OF OFFERINGS</h1>
+
+    <div class="exe-1">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <h3>DISCOVER CARSY</h3>
+    </div>
+
+    <div class="exe-2">
+      <i class="fa-solid fa-gear"></i>
+      <h3>OUR SERVICES</h3>
+    </div>
+
+    <div class="exe-3">
+      <i class="fa-solid fa-tags"></i>
+      <h3>PRICING PLANS</h3>
+    </div>
+
+    <div class="exe-4">
+      <i class="fa-solid fa-user-plus"></i>
+      <h3>JOIN OUR TEAM</h3>
+    </div>
+
+    <div class="exe-5">
+      <i class="fa-solid fa-newspaper"></i>
+      <h3>LATEST NEWS</h3>
+    </div>
+
+    <h2>STAY UPDATED WITH CARSY!</h2>
+
+    <p>
+      Subscribe to our newsletter for the latest news, exclusive offers, and expert tips on car care.
+      Join our community of car enthusiasts and never miss important updates.
+    </p>
+
+    <div class="subscribe-box">
+      <input type="email" placeholder="Enter your email">
+      <input type="submit" value="SEND">
+    </div>
+
+  </div>
+</section>
+<section id="contact">
+  <div class="contact-box">
+
+    <h1>CONTACT US</h1>
+    <p>We’re here to help you anytime. Reach us through any channel below.</p>
+
+    <div class="contact-grid">
+
+      <div class="contact-card">
+        <i class="fa-solid fa-location-dot"></i>
+        <h3>Siraha-7</h3>
+        <p>Madesh, Nepal</p>
+      </div>
+
+      <div class="contact-card">
+        <i class="fa-solid fa-phone"></i>
+        <h3>Phone</h3>
+        <p>+977 9812345678</p>
+        <p>+977 9832165498</p>
+      </div>
+
+      <div class="contact-card">
+        <i class="fa-solid fa-envelope"></i>
+        <h3>Email</h3>
+        <p>info@carsy.com</p>
+      </div>
+
+    </div>
+
+   
+
+    <!-- SOCIAL -->
+    <div class="social-box">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+    <hr>
+
+<div class="copy-right">
+
+    <p>© 2026 CARSY. All Rights Reserved. <br>
+    Developed by Suraj Mahara</p>
+
+</div>
+  </div>
+</section>  
+</body>
+
+</html>
